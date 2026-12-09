@@ -27,8 +27,8 @@
 /*
  * Development Build Macro Definitions
  */
-#define CFE_PSP_IMPL_BUILD_NUMBER   1
-#define CFE_PSP_IMPL_BUILD_BASELINE "v7.0.1"
+#define CFE_PSP_IMPL_BUILD_NUMBER   2
+#define CFE_PSP_IMPL_BUILD_BASELINE "v7.0.2"
 #define CFE_PSP_BUILD_CODENAME      "Draco" /**< @brief: Development: Code name for the current build */
 
 /*
